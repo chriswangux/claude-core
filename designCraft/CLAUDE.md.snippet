@@ -1,0 +1,20 @@
+## Design Quality — MANDATORY
+
+Before ANY UI work (new features, visual changes, component creation, page builds), read **`.claude/design-standards.md`**. This contains compiled design rules — theme methodology, motion specification, spacing system, typography hierarchy, technical anti-patterns, and quality checklists. It is the single most important file for frontend quality.
+
+**For design mindset calibration** (what separates template-level output from world-class design), read **`.claude/design-taste.md`**. Read this at the start of significant design work — new pages, components, visual overhauls — not for every small edit.
+
+**For generative/tunable UIs** (visualizers, ambient backgrounds, theming systems, anything with parameter spaces), also read **`.claude/procedural-design.md`**.
+
+**Custom command:** `/frontend` invokes the full design workflow with all standards loaded.
+
+**Core rules always in effect (do not require reading files):**
+- **Themes:** Light / Dark / System three-way toggle on everything. Default dark. Theme choice persists to localStorage before first paint
+- **Contrast:** Light theme text must pass WCAG AA — body 4.5:1, secondary 4.5:1, muted 3:1. Verify light mode FIRST
+- **Motion:** Every state change animated. No abrupt show/hide. Easing curves, stagger, choreography — never linear, never instant
+- **Spacing:** 4pt grid only (4, 8, 12, 16, 20, 24, 32, 40, 48, 64). No odd values
+- **Icons:** No emoji. SVG icons only (lucide-react for React). Three sizes: 14/16/18-24px
+- **Scrollbars:** Custom always (6px, themed thumb). No native OS scrollbars
+- **Radius:** Three sizes only — 6px (small), 10px (medium), 16px (large)
+- **Dialogs:** No `prompt()`, `alert()`, `confirm()`. Custom inline UI only
+- **CSS Layers:** All custom CSS inside `@layer` blocks (Tailwind v4). Unlayered CSS silently overrides utilities
