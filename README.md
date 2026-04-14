@@ -25,17 +25,17 @@ Each module contains:
 
 ```bash
 # 1. Copy the module's .claude files into your project
-cp -r _ClaudeCore/{module}/.claude/* your-project/.claude/
+cp -r _claudeCore/{module}/.claude/* your-project/.claude/
 
 # 2. Add the snippet to your CLAUDE.md
-cat _ClaudeCore/{module}/CLAUDE.md.snippet >> your-project/CLAUDE.md
+cat _claudeCore/{module}/CLAUDE.md.snippet >> your-project/CLAUDE.md
 ```
 
 ### Global Install (all projects)
 
 ```bash
-cp -r _ClaudeCore/{module}/.claude/* ~/.claude/
-cat _ClaudeCore/{module}/CLAUDE.md.snippet >> ~/.claude/CLAUDE.md
+cp -r _claudeCore/{module}/.claude/* ~/.claude/
+cat _claudeCore/{module}/CLAUDE.md.snippet >> ~/.claude/CLAUDE.md
 ```
 
 ## Philosophy
